@@ -1,7 +1,7 @@
-**Select the first <h2> element:**
+**Select the first <h2> element**
 //h2[1]   -  XPath
 body h2:first-of-type   -  CSS
-**Select all list items under the <ul> element with the id "fruits":**
+**Select all list items under the <ul> element with the id "fruits"**
  //ul[@id="fruits"]  -  XPath
  ul#fruits  -  CSS
 **Select the second <span> element with the class "color" under the <div> with the id "colors"**
